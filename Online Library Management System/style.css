@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+}
+
+.wrapper {
+    width: 100%;
+    background-color: grey;
+}
+
+header {
+    height: 130px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px; 
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 110px;
+    width: 110px;
+}
+
+.logo h1 {
+    color: white;
+    margin-left: 15px;
+    font-size: 20px;
+}
+
+/*nav ul {
+    list-style-type: none;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}*/
+
+section {
+    height: 650px;
+    width: 100%;
+}
+
+footer {
+    height: 120px;
+    width: 100%;
+    background-color: black;
+}
+
+.sec_img {
+    height: 100%;
+    background-image: url("images/1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.box {
+    height: 400px;
+    width: 450px; /* আপনার আসল প্রস্থ ঠিক রাখা হয়েছে */
+    background-color: rgba(0, 0, 0, 0.7);
+    margin: 70px auto;
+    color: white;
+    padding: 20px;
+}
+
+/*----------------- Student Login & Registration Pages -------------------*/
+.log_img, .reg_img {
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.log_img {
+    background-image: url("images/3.jpg");
+}
+.reg_img {
+    background-image: url("images/4.png");
+}
+
+.box1 {
+    height: 400px;
+    width: 450px;
+    background-color: rgba(0, 0, 0, 0.8);
+    margin: 70px auto;
+    color: white;
+    padding: 20px;
+}
+
+.box2 {
+    height: 600px;
+    width: 450px;
+    background-color: rgba(0, 0, 0, 0.8);
+    margin: 20px auto;
+    color: white;
+    padding: 20px;
+}
+
+/*----------------- Common Form Styles -------------------*/
+form .login {
+    margin: auto 60px;
+}
+
+input {
+    height: 25px;
+    width: 300px;
+}
